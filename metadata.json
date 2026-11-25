@@ -1,0 +1,6 @@
+{
+  "name": "霓虹星际战机 - Neon Starfighter",
+  "description": "霓虹赛博朋克风格的星际战机弹幕射击游戏，包含粒子爆炸特效、动态星空背景、多种敌机、道具升级、EMP全屏清屏大招与纯代码合成的复古电子音效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
